@@ -48,8 +48,6 @@ Permintaan:
 curl -X GET https://api.example.com/path/endpoint1?param1=value1&param2=value2
 Respons:
 
-json
-Copy code
 {
   "status": "success",
   "data": {
@@ -63,7 +61,6 @@ Permintaan:
 
 curl -X POST -H "Content-Type: application/json" -d '{"param3": "value3", "param4": "value4"}' https://api.example.com/path/endpoint2
 Respons:
-
 
 {
   "status": "success",
